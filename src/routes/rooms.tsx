@@ -2,7 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Layout, PageHero } from "@/components/Layout";
 import roomTwin from "@/assets/room-twin.jpg";
 import roomSingle from "@/assets/room-single.jpg";
-import bathroom from "@/assets/bathroom.jpg";
+import roomExtra1 from "@/assets/room-extra-1.png";
+import roomExtra2 from "@/assets/room-extra-2.png";
 import { Bed, Mountain, Bath, Wifi, Coffee, ChevronRight } from "lucide-react";
 
 export const Route = createFileRoute("/rooms")({
