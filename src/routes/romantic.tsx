@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Layout, PageHero } from "@/components/Layout";
 import honeymoon from "@/assets/honeymoon-setup.jpg";
-import romantic from "@/assets/romantic-dinner.jpg";
+
 import romanticCouple from "@/assets/romantic-couple.jpg";
 import dishSig from "@/assets/dish-signature.jpg";
 import { Heart, Cake, Flower2, ChevronRight, Star } from "lucide-react";
