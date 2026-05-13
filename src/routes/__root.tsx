@@ -75,11 +75,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { title: "Kurraya Hills — Singkawang Mountain Resort" },
       { name: "description", content: "An ultra-premium 2026 mountain retreat in Singkawang." },
       { name: "author", content: "Kurraya Hills" },
-      { property: "og:title", content: "Kurraya Hills — Singkawang" },
+      { property: "og:title", content: "Kurraya Hills — Singkawang Mountain Resort" },
       { property: "og:description", content: "An ultra-premium 2026 mountain retreat in Singkawang." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Kurraya Hills — Singkawang Mountain Resort" },
+      { name: "twitter:description", content: "An ultra-premium 2026 mountain retreat in Singkawang." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9f6d7349-ffc5-4f08-897d-349f3b3d5da9/id-preview-31686f57--b6286f1e-0c25-44b2-aa8d-990c4803c977.lovable.app-1778666783182.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/9f6d7349-ffc5-4f08-897d-349f3b3d5da9/id-preview-31686f57--b6286f1e-0c25-44b2-aa8d-990c4803c977.lovable.app-1778666783182.png" },
     ],
     links: [
       {
