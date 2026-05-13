@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { Layout, PageHero } from "@/components/Layout";
 import honeymoon from "@/assets/honeymoon-setup.jpg";
-import romantic from "@/assets/romantic-dinner.jpg";
+
+import romanticCouple from "@/assets/romantic-couple.jpg";
 import dishSig from "@/assets/dish-signature.jpg";
 import { Heart, Cake, Flower2, ChevronRight, Star } from "lucide-react";
 
@@ -79,7 +80,7 @@ function RomanticPage() {
 
       {/* Hero band */}
       <section className="relative py-32 overflow-hidden">
-        <div className="absolute inset-0 animate-ken-burns"><img src={romantic} alt="" className="w-full h-full object-cover" loading="lazy" /></div>
+        <div className="absolute inset-0 animate-ken-burns"><img src={romanticCouple} alt="" className="w-full h-full object-cover" loading="lazy" /></div>
         <div className="absolute inset-0 bg-emerald-deep/60" />
         <div className="container mx-auto px-6 relative text-center text-cream">
           <Heart className="mx-auto text-gold mb-4" />

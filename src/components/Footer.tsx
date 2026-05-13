@@ -33,9 +33,9 @@ export function Footer() {
           <div>
             <h4 className="text-gold font-display text-lg mb-4">Contact</h4>
             <ul className="space-y-3 text-sm text-cream/80">
-              <li className="flex gap-2"><MapPin size={16} className="mt-0.5 text-gold shrink-0" /> Singkawang, Kalimantan Barat, Indonesia</li>
-              <li className="flex gap-2"><Phone size={16} className="mt-0.5 text-gold shrink-0" /> +62 812-0000-0000</li>
-              <li className="flex gap-2"><Mail size={16} className="mt-0.5 text-gold shrink-0" /> hello@kurrayahills.com</li>
+              <li className="flex gap-2"><MapPin size={16} className="mt-0.5 text-gold shrink-0" /><span>Singkawang, Kalimantan Barat, Indonesia</span></li>
+              <li className="flex gap-2"><Phone size={16} className="mt-0.5 text-gold shrink-0" /><span>+62 812-0000-0000</span></li>
+              <li className="flex gap-2"><Mail size={16} className="mt-0.5 text-gold shrink-0" /><span>hello@kurrayahills.com</span></li>
             </ul>
           </div>
 

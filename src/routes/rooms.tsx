@@ -2,7 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { Layout, PageHero } from "@/components/Layout";
 import roomTwin from "@/assets/room-twin.jpg";
 import roomSingle from "@/assets/room-single.jpg";
-import bathroom from "@/assets/bathroom.jpg";
+import roomExtra1 from "@/assets/room-extra-1.png";
+import roomExtra2 from "@/assets/room-extra-2.png";
 import { Bed, Mountain, Bath, Wifi, Coffee, ChevronRight } from "lucide-react";
 
 export const Route = createFileRoute("/rooms")({
@@ -23,14 +24,14 @@ const rooms = [
     name: "Deluxe Twin Bed",
     sub: "Mountain View · 32 m²",
     desc: "Two single beds dressed in soft cotton, framed by a wide mountain-facing window. Designed for friends or family travelling close together.",
-    img: roomTwin,
+    gallery: [roomTwin, roomExtra1, roomExtra2, roomExtra1],
     features: ["2 Single Beds", "Mountain View", "Ensuite Bathroom", "Smart Wi-Fi", "In-room Coffee"],
   },
   {
     name: "Deluxe Single Bed",
     sub: "Mountain View · 30 m²",
     desc: "A king-size bed against a warm timber headboard, with full-height drapes and morning light from the east. Made for a quiet kind of luxury.",
-    img: roomSingle,
+    gallery: [roomSingle, roomExtra1, roomExtra2, roomExtra2],
     features: ["1 King Bed", "Mountain View", "Ensuite Bathroom", "Smart Wi-Fi", "In-room Coffee"],
   },
 ];
@@ -54,15 +55,22 @@ function RoomsPage() {
       <section className="py-24 container mx-auto px-6">
         <div className="space-y-32">
           {rooms.map((r, i) => (
-            <div key={r.name} className={`grid lg:grid-cols-2 gap-12 items-center ${i % 2 ? "lg:[&>*:first-child]:order-last" : ""}`}>
-              <div className="relative group">
-                <img src={r.img} alt={r.name} className="w-full rounded-sm shadow-luxe" loading="lazy" />
-                <div className="absolute -bottom-6 -right-6 bg-gradient-gold p-4 px-6 shadow-gold hidden md:block">
-                  <div className="text-xs uppercase tracking-widest text-emerald-deep/70">From</div>
-                  <div className="font-display text-3xl text-emerald-deep">Rp 600K</div>
+            <div key={r.name} className="grid lg:grid-cols-5 gap-12 items-center">
+              <div className="lg:col-span-3 relative group">
+                <div className="overflow-x-auto snap-x snap-mandatory flex gap-4 pb-4 scroll-smooth">
+                  {r.gallery.map((src, idx) => (
+                    <img
+                      key={idx}
+                      src={src}
+                      alt={`${r.name} ${idx + 1}`}
+                      className="snap-start shrink-0 w-[85%] md:w-[70%] h-[420px] object-cover rounded-sm shadow-luxe"
+                      loading="lazy"
+                    />
+                  ))}
                 </div>
+                <div className="mt-2 text-xs uppercase tracking-[0.3em] text-muted-foreground">← swipe gallery →</div>
               </div>
-              <div>
+              <div className="lg:col-span-2">
                 <div className="font-script text-3xl text-gold mb-2">type {String(i + 1).padStart(2, "0")}</div>
                 <h2 className="font-display text-4xl md:text-5xl font-light mb-2">{r.name}</h2>
                 <p className="text-sm uppercase tracking-widest text-muted-foreground mb-6">{r.sub}</p>
@@ -83,24 +91,6 @@ function RoomsPage() {
               </div>
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* Bathroom feature */}
-      <section className="py-24 bg-secondary/40">
-        <div className="container mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <div className="font-script text-3xl text-gold mb-2">the bathroom</div>
-            <h2 className="font-display text-4xl md:text-5xl mb-6">Sit-down toilet, walk-in shower.</h2>
-            <p className="text-muted-foreground text-lg leading-relaxed mb-4">
-              Each room includes a modern ensuite — wide vanity, oval mirror,
-              warm wood door, soft ambient lighting, and curated amenities.
-            </p>
-            <p className="text-muted-foreground">
-              Sit-down (closet duduk) toilet · Rain shower · Premium toiletries · Plush towels
-            </p>
-          </div>
-          <img src={bathroom} alt="Bathroom" className="rounded-sm shadow-luxe" loading="lazy" />
         </div>
       </section>
 
