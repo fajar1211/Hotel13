@@ -140,12 +140,11 @@ function Home() {
           </div>
 
           <div className="grid md:grid-cols-2 gap-6">
-            {experiences.map((e, i) => (
+            {experiences.map((e) => (
               <Link
                 key={e.title}
                 to={e.to}
                 className="group relative h-[380px] overflow-hidden rounded-sm shadow-luxe block"
-                style={{ marginTop: i % 2 === 1 ? "3rem" : 0 }}
               >
                 <img
                   src={e.img}
